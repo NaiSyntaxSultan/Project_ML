@@ -1,0 +1,17 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<MaxRain &le; 100.395<br/>entropy = 1.585<br/>samples = 100.0%<br/>value = [0.328, 0.34, 0.332]<br/>class = Medium>, fillcolor="#fdfffe"] ;
+1 [label=<entropy = 0.0<br/>samples = 25.9%<br/>value = [1.0, 0.0, 0.0]<br/>class = Low>, fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<MaxRain &le; 299.615<br/>entropy = 1.351<br/>samples = 74.1%<br/>value = [0.092, 0.459, 0.449]<br/>class = Medium>, fillcolor="#fbfefd"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+3 [label=<Season_Hot &le; 0.5<br/>entropy = 1.253<br/>samples = 51.5%<br/>value = [0.132, 0.66, 0.208]<br/>class = Medium>, fillcolor="#8ef0b7"] ;
+2 -> 3 ;
+4 [label=<entropy = 0.799<br/>samples = 30.8%<br/>value = [0.221, 0.775, 0.004]<br/>class = Medium>, fillcolor="#72eda5"] ;
+3 -> 4 ;
+5 [label=<entropy = 1.0<br/>samples = 20.7%<br/>value = [0.0, 0.489, 0.511]<br/>class = High>, fillcolor="#f9f6fe"] ;
+3 -> 5 ;
+6 [label=<entropy = 0.0<br/>samples = 22.5%<br/>value = [0.0, 0.0, 1.0]<br/>class = High>, fillcolor="#8139e5"] ;
+2 -> 6 ;
+}
